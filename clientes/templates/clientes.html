@@ -1,0 +1,21 @@
+{% extends "base.html" %} 
+{% load static %}
+  
+{% block 'head' %}
+    <link rel="stylesheet"  href="{% static 'clientes/css/cliente.css' %}">
+{% endblock %}
+
+{% block 'dashboard' %}
+    <div class="container">
+        <div clas="row">
+            <div class="col-md">
+                <p>Adicionar clientes</p>
+            </div>
+
+            <div class="col-md">
+                <p>Atualizar clientes</p>
+            </div>
+   
+    </div>
+
+{% endblock %}
